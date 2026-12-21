@@ -119,7 +119,7 @@ a { color: var(--color-accent); }
 <link rel="canonical" href="https://eonity.org/privacy/">
 <meta property="og:url" content="https://eonity.org/privacy/">
 <meta name="generator" content="TYKERF 2.0.0-dev (https://eonity.org/tykerf/)">
-<meta name="tykerf-build" content="9a9feb057095">
+<meta name="tykerf-build" content="47b52a8da506">
 </head>
 <body>
 <div id="sw--page">
@@ -151,20 +151,27 @@ a { color: var(--color-accent); }
 <tr><td>Who changed what and when (your name and account id)</td><td>Shown to your organization's members</td><td>While your organization exists</td></tr>
 <tr><td>How many Kaity requests your organization used each month</td><td>Limits of the beta</td><td>While your organization exists</td></tr>
 </tbody></table>
-<p><strong>TYDAL</strong> (your documents, if turned on): the documents you upload, their text (read from them so they can be searched) and who did what. While your organization exists.</p>
+<p><strong>TYDAL</strong> (your documents, if turned on): the documents you upload, their text (read from them so they can be searched), the descriptions, tags and search data made from them (by Aity or our own server), conversations with Aity, and who did what. While your organization exists.</p>
 <p><strong>Technical logs</strong>: when you or a visitor open a page, our server records the IP address, the address asked for, the time and the browser's description. To keep the service running and secure. 14 days.</p>
 <p><strong>Cookies</strong>: only those needed to work: your sign-in session on account.eonity.org and on the editor, a security token against forged requests, and a short-lived one that opens the draft preview of your site (10 minutes to open it, then 2 hours). No analytics, no advertising cookies. Published sites get no cookies from Eonity.</p>
 <p><strong>Legal basis</strong>: running the beta you asked to join (GDPR art. 6.1.b); our legitimate interest in keeping it secure and in knowing it's used fairly (art. 6.1.f) for logs and the activity record.</p>
 <h2 id="3-who-else-handles-it">3. Who else handles it</h2>
 <p>We use a few providers who process data for us:</p>
 <table><thead><tr><th>Provider</th><th>What for</th><th>Where</th></tr></thead><tbody>
-<tr><td><strong>OVH</strong></td><td>The server everything runs on</td><td>France</td></tr>
+<tr><td><strong>OVH</strong></td><td>The physical server everything runs on, in its data centre. We installed it and run everything on it ourselves; OVH holds the hardware but has no access to the system</td><td>France</td></tr>
 <tr><td><strong>Google</strong></td><td>Sending our emails (Google Workspace, from noreply@eonity.org)</td><td>EU / US</td></tr>
-<tr><td><strong>Anthropic</strong></td><td>Kaity: when you ask Kaity, the request and the parts of your site she needs are sent to Anthropic's API. Under Anthropic's commercial terms, these are not used to train their models</td><td>US</td></tr>
 <tr><td><strong>Cloudflare</strong></td><td>Domain names (DNS) for eonity.org and tydalia.com. Your pages don't pass through it</td><td>EU / US</td></tr>
 </tbody></table>
+<p><strong>AI providers.</strong> Kaity (in TYKERF) and Aity (in TYDAL) work with one AI provider at a time, which we choose and may change during the beta:</p>
+<table><thead><tr><th>Provider</th><th>Company</th><th>Where</th></tr></thead><tbody>
+<tr><td><strong>Anthropic</strong> (Claude)</td><td>Anthropic PBC</td><td>US</td></tr>
+<tr><td><strong>Google</strong> (Gemini)</td><td>Google LLC</td><td>US</td></tr>
+<tr><td><strong>OpenAI</strong> (GPT, Whisper)</td><td>OpenAI, L.L.C.</td><td>US</td></tr>
+<tr><td><strong>Z.ai</strong> (GLM)</td><td>Jingsheng Hengxing Technology Pte. Ltd.</td><td>Singapore</td></tr>
+</tbody></table>
+<p>When you ask Kaity or Aity something, the request and the parts of your site or documents they need are sent to that provider's API. TYDAL may also send a document to it to describe it, tag it, read a picture, make it searchable or transcribe a recording. Some of TYDAL's work can run on a model on our own server instead; then nothing leaves it. We use the providers' paid API services, whose terms say they don't train their models on what we send; each keeps requests for a limited time under its own terms.</p>
 <p>If you choose them yourself: <strong>GitHub</strong> (if you publish your site to a GitHub repository) and <strong>your own Claude</strong> (Anthropic, under your Claude account's terms).</p>
-<p>Transfers outside the EU (Anthropic, Google, Cloudflare) rely on the EU–US Data Privacy Framework or the European Commission's standard contractual clauses.</p>
+<p>Transfers outside the EU rely on the EU–US Data Privacy Framework or the European Commission's standard contractual clauses (Anthropic, Google, OpenAI, Cloudflare), and on the standard contractual clauses for Z.ai in Singapore.</p>
 <p>We never sell your data or share it with anyone else, unless the law obliges us.</p>
 <h2 id="4-your-rights">4. Your rights</h2>
 <p>You can ask us to see your data, correct it, delete it, receive it in a usable format, or stop or limit how we use it. Write to <a href="mailto:privacy@eonity.org">privacy@eonity.org</a>; we answer within a month. To delete your account during the beta, write to the same address: we delete your account, and your organization's sites and documents if you're their only owner, within 30 days. Before that, keep a copy of what you want.</p>
