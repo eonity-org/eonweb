@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beta terms — Eonity</title>
+<style id="sw--style">@layer tykerf, theme, kit, page;
+@layer tykerf {
+
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font:16px/1.5 system-ui,sans-serif;color:#1d1d1f;background:#fff}
+#sw--page>.sw-op,#sw--page>.sw-leaf{min-height:100vh}
+.sw-H{display:flex;flex-direction:column;min-width:0}
+.sw-V{display:flex;flex-direction:row;min-width:0}
+.sw-W,.sw-P{display:grid;min-width:0}
+.sw-slot>*{flex:1 1 auto}
+.sw-leaf{padding:12px;min-width:0;overflow-wrap:break-word}
+:where(.sw-leaf>:first-child){margin-top:0}:where(.sw-leaf>:last-child){margin-bottom:0}
+:where(.sw-leaf p){margin:0 0 .6em}
+:where(.sw-leaf img){max-width:100%;height:auto;display:block}
+:where(.sw-fill img){width:100%}
+/* default look of boxes: zero specificity so a box's own scoped CSS always wins */
+:where(.sw-d0.sw-leaf){background:#eef3ff}:where(.sw-d1.sw-leaf){background:#f2fbf4}:where(.sw-d2.sw-leaf){background:#fff7ec}:where(.sw-d3.sw-leaf){background:#f8f0ff}
+:where(.sw-leaf){outline:1px solid #0001}
+.sw-label{font:600 11px/1.2 ui-monospace,monospace;color:#0008;margin-bottom:4px}
+.sw-img{background:repeating-linear-gradient(45deg,#0001 0 8px,#0002 8px 16px);max-width:100%}
+.t-dark,.t-dark .sw-leaf{background:#1d1d1f;color:#f5f5f7}
+.sw-overlay{position:absolute;background:#fff;border:1px solid #0003;border-radius:8px;padding:8px 12px;box-shadow:0 4px 16px #0002}
+
+}</style>
+<link rel="icon" href="../favicon.ico" type="image/x-icon">
+<meta name="description" content="The terms of the Eonity private beta: what it is, what we ask of you, and what we can’t promise yet.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Beta terms — Eonity">
+<meta property="og:description" content="The terms of the Eonity private beta: what it is, what we ask of you, and what we can’t promise yet.">
+<meta property="og:image" content="https://eonity.org/assets/images/eonity-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<style data-tykerf-fonts>
+@font-face { font-family: "Inter"; src: url("../assets/fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Manrope"; src: url("../assets/fonts/manrope-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+</style>
+<!-- TYKERF theme: every template and component uses these variables. Change them in the Page tab. -->
+<style data-tykerf-theme data-tykerf-preset="biased">@layer theme {
+
+:root {
+  --color-bg: #f7f6f2;
+  /* bands, cards and lines follow the background unless you give them a colour of their own */
+  --color-band: #eeece4;
+  --color-surface: #fcfbf8;
+  --color-text: #17313f;
+  --color-muted: #465a64;
+  --color-border: #dcd9d0;
+  --color-accent: #0a5475;
+  /* Eonity: the logos' lighter blue, for labels and the coloured line of a headline */
+  --color-accent-2: #287c9c;
+  --color-on-accent: #ffffff;
+  /* a pastel of the accent, for soft bands and cards */
+  --color-soft: #e4eef2;
+  /* a second accent for details (rules, dots, bars) and figures on dark cards; light enough for the dark band */
+  --color-highlight: #ea9a27;
+  /* the one dark band a page may have (#tone-dark): a footer, a hero */
+  --color-dark: #0b3f57;
+  --color-on-dark: #f7f6f2;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-heading: "Manrope", system-ui, sans-serif;
+  /* a second voice for subtitles and quotes */
+  --font-accent: "Manrope", system-ui, sans-serif;
+  --weight-heading: 700;
+  --tracking-heading: -0.035em;
+  --text-hero: clamp(42px, 6vw, 84px);
+  --text-title: clamp(30px, 3.4vw, 46px);
+  --text-lead: clamp(18px, 1.5vw, 21px);
+  --text-body: 17px;
+  --radius: 10px;
+  --radius-button: 6px;
+  --gap: 24px;
+  --space-section: clamp(64px, 8vw, 112px);
+  --max-width: 1240px;
+}
+body { background: var(--color-bg); color: var(--color-text); font: var(--text-body)/1.6 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: var(--weight-heading); letter-spacing: var(--tracking-heading); line-height: 1.08; margin: 0 0 .5em; text-wrap: balance; }
+p { text-wrap: pretty; }
+a { color: var(--color-accent); }
+/* boxes look like the page, not like TYKERF's default coloured outline; components set their own padding */
+:where(.sw-leaf) { background: none; outline: none; }
+.sw-leaf { padding: 0; }
+/* #dense: one section packed tighter (less space around it, smaller titles), whatever the theme */
+.t-dense { --space-section: clamp(32px, 4vw, 56px); --text-title: clamp(24px, 2.6vw, 32px); --text-hero: clamp(32px, 4vw, 52px); --gap: 16px; }
+/* band tones: tag a block #tone-alt, #tone-soft or #tone-dark; the block (a box with any code, or a whole
+   container) takes the band's background, and components inside paint var(--section-bg) too */
+.t-tone-alt { --section-bg: var(--color-band); background: var(--section-bg); }
+.t-tone-soft { --section-bg: var(--color-soft); --color-muted: color-mix(in srgb, var(--color-text) 78%, var(--color-soft)); background: var(--section-bg); }
+.t-tone-dark {
+  --section-bg: var(--color-dark);
+  background: var(--section-bg);
+  --color-text: var(--color-on-dark);
+  --color-muted: color-mix(in srgb, var(--color-on-dark) 66%, var(--color-dark));
+  --color-border: color-mix(in srgb, var(--color-on-dark) 14%, var(--color-dark));
+  --color-surface: color-mix(in srgb, var(--color-on-dark) 6%, var(--color-dark));
+  --color-soft: color-mix(in srgb, var(--color-accent) 22%, var(--color-dark));
+  color: var(--color-text);
+}
+
+}</style>
+<!-- eonity: every page -->
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+<meta property="og:site_name" content="Eonity">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The eonity logo above the line “Structure and meaning for people and AI.” above the TYDAL, TYKERF and TYSET logos.">
+<meta name="twitter:site" content="@eonity_org">
+<meta name="twitter:image:alt" content="The eonity logo above the line “Structure and meaning for people and AI.” above the TYDAL, TYKERF and TYSET logos.">
+<!-- /eonity: every page -->
+<link rel="stylesheet" href="../kit/site.css?v=9cfe97a36f57" data-tykerf-kit>
+
+<link rel="canonical" href="https://eonity.org/beta-terms/">
+<meta property="og:url" content="https://eonity.org/beta-terms/">
+<meta name="generator" content="TYKERF 2.0.0-dev (https://eonity.org/tykerf/)">
+<meta name="tykerf-build" content="9a9feb057095">
+</head>
+<body>
+<div id="sw--page">
+<div id="sw-page" data-sw="page" class="sw-op sw-H sw-d0" style="">
+<header id="sw-nav" data-sw="nav" class="sw-leaf sw-d1" style=""><header class="site-header"><div class="container header-inner"><a class="brand" href="../" aria-label="Eonity home"><img src="../assets/images/eonity-logo-64.png" srcset="../assets/images/eonity-logo-64.png 1x, ../assets/images/eonity-logo-140.png 2x" width="139" height="48" alt="Eonity"></a><nav aria-label="Main navigation"><a href="../">Home</a><a href="../tydal/">TYDAL<small class="nav-hint">Digital assets</small></a><a href="../tykerf/">TYKERF<small class="nav-hint">Websites</small></a><a href="../tyset/">TYSET<small class="nav-hint">Documents</small></a><a href="../about/">About</a></nav><nav class="nav-more" aria-label="Guides and documentation"><a href="../guides/">Guides</a><a href="../developers/">Developers</a></nav><a class="header-github" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" href="https://github.com/eonity-org">GitHub <span aria-hidden="true">↗</span></a></div></header>
+<script type="module">var e=document.querySelector(`.site-header`);if(e){let t=()=>{document.documentElement.style.setProperty(`--header-height`,`${e.getBoundingClientRect().height}px`)};t(),new ResizeObserver(t).observe(e)}</script>
+<script type="module">var n=document.querySelectorAll(`.header-inner nav a`);if(n.length&&![...n].some(a=>a.hasAttribute(`aria-current`))){let h=location.pathname,b=null,l=0;n.forEach(a=>{let p=new URL(a.href).pathname;p!==`/`&&h.startsWith(p)&&p.length>l&&(b=a,l=p.length)}),b&&b.setAttribute(`aria-current`,`true`)}</script>
+</header>
+<main id="sw-content" data-sw="content" class="sw-leaf sw-d1" style=""><article class="container content-page"><p class="eyebrow">Eonity beta</p><h1>Beta terms</h1><p class="content-intro">Thanks for trying Eonity before anyone else. These terms are short because the beta is free and small. Please read them: they explain what the beta is, what we ask of you, and what we can't promise yet.</p><p class="page-date">Version beta-2026-12 · Updated <time data-tykerf-macro="updated" datetime="2026-12-21">December 21, 2026</time></p><div class="prose"><h2 id="1-who-we-are">1. Who we are</h2>
+<p>Eonity is developed and run by <strong>John Pree (eonity.org)</strong>, reachable at <a href="mailto:privacy@eonity.org">privacy@eonity.org</a>. "We" means them. "You" means the person accepting these terms. How we handle personal data is in the <a href="../privacy/">privacy notice</a>.</p>
+<h2 id="2-what-the-beta-is">2. What the beta is</h2>
+<p>The beta gives invited people early access to:</p>
+<ul>
+<li><strong>Your Eonity account</strong> (during the beta at account.sas.eonity.org): your sign-in, your organizations, their members and invitations, and the products turned on for each.</li>
+<li><strong>TYKERF</strong>: the editor for your organization's website (at <code>&lt;your organization&gt;.sas.eonity.org</code>), with Kaity, the assistant that changes pages on request, and a connector for your own Claude.</li>
+<li><strong>TYDAL</strong>: your organization's documents, if it's turned on for you.</li>
+</ul>
+<p>The beta is <strong>free</strong>. There are no plans, no payment details and no charges. If paid plans come, nobody is moved to one without choosing it.</p>
+<p>Access is by <strong>invitation only</strong>. An invitation is personal: the invitations you may pass on are the ones the screens show you.</p>
+<h2 id="3-what-beta-means">3. What "beta" means</h2>
+<ul>
+<li><strong>Things will change and break.</strong> Features may be added, changed or removed, sometimes without warning. There may be bugs and interruptions.</li>
+<li><strong>No guarantees</strong> of availability, speed or that your work is kept (see section 6).</li>
+<li><strong>Limits apply.</strong> Each organization has a number of Kaity requests a month and other limits shown in the screens. We may change them during the beta.</li>
+<li><strong>We may end it.</strong> We may end the beta, or your access to it, with at least <strong>5 days'</strong> notice by email, so you can keep what you need. We may end it sooner, without notice, if you break section 5, or if keeping it open would put others at risk.</li>
+</ul>
+<h2 id="4-your-website-and-your-content">4. Your website and your content</h2>
+<ul>
+<li><strong>What you make stays yours.</strong> Your pages, texts, pictures and documents belong to you (or to whoever gave you the right to use them). You give us only the permission we need to store them, show them in the editor, process them as you ask (for example with Kaity), and publish them where you choose.</li>
+<li><strong>Publishing is automatic.</strong> On our hosting, every page that is <strong>on</strong> goes public within seconds at your organization's address (during the beta, <code>&lt;your organization&gt;.sas.tydalia.com</code>). This includes changes made by Kaity and new pages. Pages that are <strong>off</strong> are not published: members of your organization can still see them. If something isn't ready, turn the page off first.</li>
+<li><strong>You are responsible for what you publish</strong> and for having the right to it: texts, pictures, fonts, embedded content, and anything visitors send through your site. If your site collects personal data from visitors, you are responsible for that, including telling your visitors about it.</li>
+<li><strong>Your site's own scripts</strong> (code you add to a box or to the page's head, code that comes with an imported site, embeds that need a script) don't run inside the editor, for everyone's safety. They run in the draft preview (<em>Open in a new tab</em>) and on your published site, separated from your account. Check them there.</li>
+<li><strong>Kaity can make mistakes.</strong> Read what she changes before you rely on it. Every change can be undone from the page's history.</li>
+<li><strong>Your own Claude.</strong> If you connect your own Claude to TYKERF or TYDAL, what it reads and writes is also handled by Anthropic under the terms of your own Claude account. You can disconnect it at any time from your Eonity account's <strong>Connections</strong>.</li>
+</ul>
+<h2 id="5-using-it-fairly">5. Using it fairly</h2>
+<p>Please don't use Eonity to:</p>
+<ul>
+<li>publish anything illegal, or that infringes someone else's rights;</li>
+<li>imitate another person, company or brand, collect passwords or payment details under false pretences, or send spam;</li>
+<li>spread malware, or attack, probe or overload Eonity or anyone else (if you find a weakness, tell us at <a href="mailto:dev@eonity.org">dev@eonity.org</a>: section 8);</li>
+<li>get around the limits of the beta, or share your access with people who weren't invited.</li>
+</ul>
+<p>We may take down a page, pause a site or end an account that breaks these rules. Where we can, we tell you first.</p>
+<h2 id="6-keep-a-copy-of-your-work">6. Keep a copy of your work</h2>
+<p><strong>There are no backups during this beta yet.</strong> If something goes wrong on our side, your work may be lost. Keep your own copies of what matters to you: your texts, pictures and the documents you upload. We'll tell you when backups start.</p>
+<h2 id="7-liability">7. Liability</h2>
+<p>The beta is given <strong>as it is</strong>, free, to try things out. As far as the law allows, we are not liable for loss of work, data, income or other indirect loss arising from using it. Nothing in these terms limits liability that the law doesn't allow to be limited, such as for wilful misconduct or gross negligence, or your rights as a consumer.</p>
+<h2 id="8-feedback-and-security">8. Feedback and security</h2>
+<p>We'd love to hear what works and what doesn't. If you send ideas or suggestions, we may use them to improve Eonity without owing you anything for them.</p>
+<p>Security problems: please report them privately to <a href="mailto:dev@eonity.org">dev@eonity.org</a>, not in public, and give us a reasonable time to fix them.</p>
+<h2 id="9-tell-people-about-it">9. Tell people about it</h2>
+<p>Please do. Post about Eonity, share screenshots and videos of what you make with it, say what you like and what you don't, in public or to us. Tag Eonity on X (<a href="https://x.com/eonity_org" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">x.com/eonity_org</a>) if you like. Two things only: don't show other people's content or personal data without their OK, and keep in mind that the beta changes, so what you show may look different later.</p>
+<h2 id="10-changes-to-these-terms">10. Changes to these terms</h2>
+<p>When these terms change, we tell you, and you accept the new version the next time you sign in. If you don't accept, you can stop using the beta.</p>
+<h2 id="11-law">11. Law</h2>
+<p>These terms are governed by Spanish law. If you're a consumer, you also keep the protections of the law where you live.</p>
+<p>You must be at least <strong>18</strong> to take part.</p>
+</div></article>
+</main>
+<footer id="sw-footer" data-sw="footer" class="sw-leaf sw-d1" style=""><footer class="site-footer"><div class="container footer-top"><div><a class="brand" href="../" aria-label="Eonity home"><img src="../assets/images/eonity-logo-64.png" srcset="../assets/images/eonity-logo-64.png 1x, ../assets/images/eonity-logo-140.png 2x" width="139" height="48" alt="Eonity"></a><p>People and AI, working together.</p></div><div class="footer-nav"><div class="footer-links"><a href="../tydal/">TYDAL</a><a href="../tykerf/">TYKERF</a><a href="../tyset/">TYSET</a><a href="../guides/">User guides</a><a href="../developers/">Developer docs</a><a href="../about/">About Eonity</a></div><div class="footer-links footer-contact"><a href="mailto:dev@eonity.org">Write to us: dev@eonity.org</a><a target="_blank" rel="noopener noreferrer" title="Opens in a new tab" href="https://github.com/eonity-org">GitHub <svg class="external-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"></path></svg></a><a target="_blank" rel="noopener noreferrer" title="Opens in a new tab" href="https://x.com/eonity_org">Follow Eonity on X <svg class="external-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"></path></svg></a></div></div></div></div><div class="container footer-bottom"><div class="footer-row"><span>© <span data-tykerf-macro="year">2026</span> <a href="../about/">Eonity</a>. Open-source projects under the <a target="_blank" rel="noopener noreferrer" title="Opens in a new tab" href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>.</span><a href="../legal/">Legal notice</a></div><div class="footer-row"><span>Website edited and published with <a target="_blank" rel="noopener noreferrer" title="Opens in a new tab" href="https://github.com/eonity-org/tykerf">TYKERF</a> on <time data-tykerf-macro="published" datetime="2026-12-21">December 21, 2026</time>.</span><a target="_blank" rel="noopener noreferrer" title="Opens in a new tab" href="https://github.com/eonity-org/eonweb">Website source <svg class="external-arrow" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M4 4h8v8"></path></svg></a></div></div></footer>
+</footer>
+</div>
+
+</div>
+
+</body>
+</html>
