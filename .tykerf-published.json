@@ -3,6 +3,7 @@
   "note": "The files TYKERF publishes here. It replaces and removes only these.",
   "files": [
     ".nojekyll",
+    ".well-known/ai-catalog.json",
     "404.html",
     "CNAME",
     "about/index.html",

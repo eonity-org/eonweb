@@ -1,0 +1,153 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Eonity",
+    "identifier": "https://eonity.org"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:eonity.org:mcp:tykerf",
+      "displayName": "TYKERF Community Edition",
+      "description": "Change a website by pointing at it: AI edits one block at a time, you review and can undo.",
+      "type": "application/mcp-server+json",
+      "data": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.eonity-org/tykerf",
+        "description": "Change a website by pointing at it: AI edits one block at a time, you review and can undo.",
+        "title": "TYKERF Community Edition",
+        "repository": {
+          "url": "https://github.com/eonity-org/tykerf",
+          "source": "github"
+        },
+        "version": "1.0.3",
+        "websiteUrl": "https://eonity.org/tykerf/",
+        "packages": [
+          {
+            "registryType": "mcpb",
+            "identifier": "https://github.com/eonity-org/tykerf/releases/download/v1.0.3/tykerf.mcpb",
+            "fileSha256": "1f880235468b494ec661dfcfa7b873348d524a608998746dc13f0a2757d84653",
+            "transport": {
+              "type": "stdio"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "identifier": "urn:air:eonity.org:mcp:tydal-org",
+      "displayName": "TYDAL organization",
+      "description": "Search, describe and organize the digital asset library of an organization in TYDAL.",
+      "type": "application/mcp-server+json",
+      "data": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.eonity-org/tydal-org",
+        "title": "TYDAL organization",
+        "description": "Search, describe and organize the digital asset library of an organization in TYDAL.",
+        "websiteUrl": "https://eonity.org/tydal/",
+        "repository": {
+          "url": "https://github.com/eonity-org/tydal",
+          "source": "github",
+          "subfolder": "org-mcp"
+        },
+        "version": "1.2.0",
+        "packages": [
+          {
+            "registryType": "npm",
+            "registryBaseUrl": "https://registry.npmjs.org",
+            "identifier": "@tydal/org-mcp",
+            "version": "1.2.0",
+            "runtimeHint": "npx",
+            "transport": {
+              "type": "stdio"
+            },
+            "environmentVariables": [
+              {
+                "name": "TYDAL_BASE_URL",
+                "description": "Address of your TYDAL's API, such as https://your-tydal.example/api/v1",
+                "isRequired": false,
+                "isSecret": false,
+                "format": "string",
+                "default": "http://localhost:8000/api/v1"
+              },
+              {
+                "name": "TYDAL_TOKEN",
+                "description": "Your personal access token in TYDAL",
+                "isRequired": true,
+                "isSecret": true,
+                "format": "string"
+              },
+              {
+                "name": "TYDAL_ORG_ID",
+                "description": "The organization's identifier (UUID)",
+                "isRequired": true,
+                "isSecret": false,
+                "format": "string"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "identifier": "urn:air:eonity.org:mcp:tydal-vault",
+      "displayName": "TYDAL Vault",
+      "description": "Read one Vault, a chosen selection of a TYDAL library; write to it only with a write key.",
+      "type": "application/mcp-server+json",
+      "data": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.eonity-org/tydal-vault",
+        "title": "TYDAL Vault",
+        "description": "Read one Vault, a chosen selection of a TYDAL library; write to it only with a write key.",
+        "websiteUrl": "https://eonity.org/tydal/",
+        "repository": {
+          "url": "https://github.com/eonity-org/tydal",
+          "source": "github",
+          "subfolder": "vault-mcp"
+        },
+        "version": "1.1.0",
+        "packages": [
+          {
+            "registryType": "npm",
+            "registryBaseUrl": "https://registry.npmjs.org",
+            "identifier": "@tydal/vault-mcp",
+            "version": "1.1.0",
+            "runtimeHint": "npx",
+            "transport": {
+              "type": "stdio"
+            },
+            "environmentVariables": [
+              {
+                "name": "TYDAL_BASE_URL",
+                "description": "Address of your TYDAL, such as https://your-tydal.example",
+                "isRequired": true,
+                "isSecret": false,
+                "format": "string"
+              },
+              {
+                "name": "TYDAL_VAULT",
+                "description": "The Vault, as organization/vault, such as acme/press-kit",
+                "isRequired": true,
+                "isSecret": false,
+                "format": "string"
+              },
+              {
+                "name": "TYDAL_VAULT_KEY",
+                "description": "Read key, for private Vaults only",
+                "isRequired": false,
+                "isSecret": true,
+                "format": "string"
+              },
+              {
+                "name": "TYDAL_VAULT_WRITE_KEY",
+                "description": "Write key, only to let the assistant write to the Vault",
+                "isRequired": false,
+                "isSecret": true,
+                "format": "string"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
